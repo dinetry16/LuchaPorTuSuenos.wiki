@@ -37,7 +37,7 @@ El videojuego será lanzado por ahora en pc y después de un tiempo trataremos d
 Será un juego de plataforma entretenido y con gran futuro ya que como lo fue Mario fue un juego muy famoso y divertido; en este trataremos de renovar a algunas cosas y tratar de darle una historia para que sea más llamativo se empezara haciendo para computadora para después pasarlo a teléfonos y consolas.
 Este juego tiene mucha proyección a futuro ya que los juegos de plataforma nunca pasan de moda y siempre son entretenidos y llamativos para el público en general.
 Al unirse a este proyecto lograran un gran ambiente de trabajo donde podrán tener una proyección a futuro y ganar dinero al hacerlo y al mismo tiempo en un futuro conforme las ganancias que vaya generando el juego el juego será muy divertido y tendrá gran enfoque a futuro.
-## DEMO: 
+## Demo: 
 En el caso del demo se hará un solo nivel de prueba donde se checará la calidad del juego y lo llamativo del juego, aquí podremos utilizar lo que son los potenciadores y de enemigo será solo los rivales también podrá encontrar aficionados para tratar de sumar vidas y tendrás 3 vidas habrá obstáculos y gradas para darles una prueba de lo que será el juego, el objetivo será llegar a la portería final será un nivel de prueba para ver qué tan entretenido se les hará a los jugadores.
 
 
