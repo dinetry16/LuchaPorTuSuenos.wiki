@@ -39,6 +39,21 @@ Este juego tiene mucha proyección a futuro ya que los juegos de plataforma nunc
 Al unirse a este proyecto lograran un gran ambiente de trabajo donde podrán tener una proyección a futuro y ganar dinero al hacerlo y al mismo tiempo en un futuro conforme las ganancias que vaya generando el juego el juego será muy divertido y tendrá gran enfoque a futuro.
 ## Demo: 
 En el caso del demo se hará un solo nivel de prueba donde se checará la calidad del juego y lo llamativo del juego, aquí podremos utilizar lo que son los potenciadores y de enemigo será solo los rivales también podrá encontrar aficionados para tratar de sumar vidas y tendrás 3 vidas habrá obstáculos y gradas para darles una prueba de lo que será el juego, el objetivo será llegar a la portería final será un nivel de prueba para ver qué tan entretenido se les hará a los jugadores.
+## METAS LOGRADAS O NO LOGRADAS.
+
+## LOGRADAS.
+•	La animación del personaje y de los enemigos
+•	Diseño del menú
+•	Diseño de los personajes
+•	Diseño de los enemigos
+•	Diseño de la pantalla del juego
+•	Planeación de las tareas entre el equipo
+## NO LOGRADAS.
+•	Juego final terminado
+•	Los dibujos en mejor forma
+•	Dibujos con mayor detalle 
+•	Programar el juego hasta el punto deseado
+•	Planeación del tiempo
 
 
 
